@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Explore parking | ParkFinder</title><link rel="stylesheet" href="../css/main.css"><link rel="stylesheet" href="../css/components.css"><link rel="stylesheet" href="../css/dashboard.css"><link rel="stylesheet" href="../css/responsive.css"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script></head>
+<body><div id="nav"></div>
+<main class="wrap"><h1>Explore parking</h1>
+<form class="card filters" onsubmit="return false"><input id="fq" placeholder="Area or landmark" aria-label="Location"><input id="fmax" type="number" min="1" placeholder="Max ₹/hr" aria-label="Max price per hour"><select id="fveh" aria-label="Vehicle"><option value="">Any vehicle</option><option>Bike</option><option>Hatchback</option><option>Sedan</option><option>SUV</option></select><select id="ftype" aria-label="Parking type"><option value="">Any type</option><option value="open">Open</option><option value="covered">Covered</option><option value="basement">Basement</option><option value="ev">EV charging</option></select></form>
+<div class="bar"><span id="count" class="muted"></span><div class="seg"><button id="vlist" class="on">List</button><button id="vmap">Map</button></div></div>
+<div id="list" class="grid"></div><div id="map" hidden></div></main>
+<script type="module">import {initExplore} from '../js/parking.js'; initExplore();</script>
+</body></html>

@@ -1,0 +1,2 @@
+@media(max-width:800px){.two{grid-template-columns:1fr}.filters{grid-template-columns:1fr 1fr}.hero h1{font-size:28px}.nav nav{gap:10px}}
+@media(max-width:480px){.wrap{padding:16px 14px 48px}.filters{grid-template-columns:1fr}.hero form{flex-direction:column}h1{font-size:25px}}
